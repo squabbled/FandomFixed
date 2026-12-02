@@ -1,11 +1,11 @@
 ! Title: FandomFixed
 ! Homepage: https://github.com/squabbled/FandomFixed
 
-! fix the entire layout, remove sidebar, ads, spam, etc
+! Global fixes for navigation, gets rid of the infamous slopbar
+
 fandom.com##.global-navigation
 fandom.com##.anon.global-navigation
 fandom.com##.a-list-feed
-fandom.com##.search-box-bottom-wrapper
 fandom.com##div.wds-global-footer__column:nth-of-type(4)
 fandom.com##.wds-is-follow-us.wds-global-footer__section
 fandom.com##.entry-content.article-content > div
@@ -20,6 +20,30 @@ fandom.com##.page__right-rail
 fandom.com##.fandom-community-header__top-container > .wds-button-group.wiki-tools > a.wds-is-secondary.wds-button:nth-of-type(2)
 fandom.com##.is-visible.fandom-sticky-header > .wds-button-group.wiki-tools > a.wds-is-secondary.wds-button:nth-of-type(2)
 fandom.com###mw-data-after-content
+fandom.com##.CurrentWiki-module_wrapperLeftPanelDark__tW1Y8.current-wiki-scrollable-content.CurrentWiki-module_wrapperLeftPanel__jXDx7
+fandom.com##.Tab-module_leftTab__QS-9Z.navigation-tab.Tab-module_tab__50n3d
+fandom.com##.global-explore-navigation__nav
+fandom.com##.global-explore-navigation__top
+fandom.com##path.cls-1
+fandom.com##path.cls-6
+fandom.com##.global-top-navigation__fandom-logo > svg
+fandom.com##.global-explore-navigation
+fandom.com##.community-navigation__fandom-heart__link
+fandom.com##.community-navigation__fandom-heart
+fandom.com##.SearchInput-module_suggestionsList__xJ4Di
+fandom.com##header.SearchInput-module_suggestionsBoxHeading__mqgBe:nth-of-type(2)
+fandom.com##.global-top-navigation__start-new-wiki__label.global-top-navigation__button-label
+fandom.com##.global-top-navigation__start-new-wiki__anchor.global-top-navigation__link
+fandom.com##.post-attribution__avatar > .wds-avatar
+fandom.com##.wds-avatar
+fandom.com##.LightboxCarousel
+
+! Age verification. This works for me in the US. I don't know if they have stricter rules in UK/AU/the rest of the world. Let me know if it gets stuck or doesn't pass age verification.
+
+fandom.com##.AgeGateDialog-module_modal__huX7o
+
+! Footer
+
 fandom.com##.mcf-wrapper
 fandom.com##.global-footer__content > div:nth-of-type(4)
 fandom.com##.global-footer__section-social-links.global-footer__section
@@ -42,29 +66,23 @@ fandom.com##:root:style(--desktop-global-navigation-width: unset !important;)
 fandom.com###community-navigation > .sign-in.global-action__item
 fandom.com##.community-navigation:style(transform: translateY(100%) !important;)
 fandom.com###global-top-navigation
-
-! search
-fandom.com##.top-results
-fandom.com##.unified-search__layout__right-rail
-fandom.com##li.unified-search__profiles__profile:nth-of-type(4) > div > [href^="https://youtube.fandom.com/wiki/Special:Search"]
-fandom.com##li.unified-search__profiles__profile:nth-of-type(2) > div > [href^="https://youtube.fandom.com/wiki/Special:Search"]
-fandom.com##li.unified-search__profiles__profile:nth-of-type(6) > div > [href^="https://youtube.fandom.com/wiki/Special:Search"]
-! community specific fixes
-youtube.fandom.com##.DiscordWidget
-
-! 2023-10-23 https://wowpedia.fandom.com
-wowpedia.fandom.com##.bg-darkblue.mpcontentbox > .center > div
-wowpedia.fandom.com##.bg-darkblue.mpcontentbox
-
-! 2023-10-23 https://naruto.fandom.com
-naruto.fandom.com##table.mainpage-box:nth-of-type(6)
-naruto.fandom.com##.animangafooter
 www.fandom.com##.div-block > .w-embed.html-embed
 www.fandom.com##.metal-toxicology-report_sound-bytes
 www.fandom.com##.w-inline-block.link-block
 www.fandom.com##.w-clearfix.div-block-7
 fandom.com##.post-details-desktop__right
-! notification blocker
+
+! Trending articles
+
+fandom.com##.category-page__trending-pages
+fandom.com##.category-page__trending-pages-header
+
+! Fix background
+
+fandom.com##.fandom-community-header__background:style(width: 100% !important;)
+
+! Notifications
+
 fandom.com##.notifications-placeholder
 fandom.com##.post-footer__upvote.upvote
 fandom.com##.post-footer__share-button.post-footer__action > .wds-icon-small.wds-icon > use
@@ -72,32 +90,47 @@ fandom.com###highlight__main-container
 fandom.com##.reply__upvote.upvote
 fandom.com##.global-footer
 
-! 2024-01-04 https://fallout.fandom.com
-fallout.fandom.com##.rcs-container > table.va-portal-section:nth-of-type(2) > tbody > tr:nth-of-type(2) > .va-portal-body
-fandom.com##.LightboxCarousel
+! Google Login popup
 
-! Blocks more annoyances on the latest UI that Fandom has rolled out.
-! Yes, the page isn't full screen even when clicking the maximize button. Click it and then refresh the page, the page should fit the whole screen again.
-fandom.com##.CurrentWiki-module_wrapperLeftPanelDark__tW1Y8.current-wiki-scrollable-content.CurrentWiki-module_wrapperLeftPanel__jXDx7
-fandom.com##.Tab-module_leftTab__QS-9Z.navigation-tab.Tab-module_tab__50n3d
-fandom.com##.global-explore-navigation__nav
-fandom.com##.global-explore-navigation__top
-fandom.com##path.cls-1
-fandom.com##path.cls-6
-fandom.com##.global-top-navigation__fandom-logo > svg
-fandom.com##.global-explore-navigation
-fandom.com##.community-navigation__fandom-heart__link
-fandom.com##.community-navigation__fandom-heart
-fandom.com##.SearchInput-module_suggestionsList__xJ4Di
-fandom.com##header.SearchInput-module_suggestionsBoxHeading__mqgBe:nth-of-type(2)
-fandom.com##.global-top-navigation__start-new-wiki__label.global-top-navigation__button-label
-fandom.com##.global-top-navigation__start-new-wiki__anchor.global-top-navigation__link
-fandom.com##.post-attribution__avatar > .wds-avatar
-fandom.com##.wds-avatar
+fandom.com###onetap_google_intermediate_iframe
+
+! search
+
+fandom.com##.top-results
+fandom.com##.unified-search__layout__right-rail
+fandom.com##li.unified-search__profiles__profile:nth-of-type(4) > div > [href^="https://youtube.fandom.com/wiki/Special:Search"]
+fandom.com##li.unified-search__profiles__profile:nth-of-type(2) > div > [href^="https://youtube.fandom.com/wiki/Special:Search"]
+fandom.com##li.unified-search__profiles__profile:nth-of-type(6) > div > [href^="https://youtube.fandom.com/wiki/Special:Search"]
+fandom.com##ul.search-app__suggestions-list:nth-of-type(2)
+fandom.com##header.search-app__heading:nth-of-type(2) > p
+fandom.com##.wds-is-secondary.wds-button.share-button
+fandom.com##a.wds-is-secondary.wds-button.collections-save-button
+fandom.com##.search-box-bottom-wrapper
+
+
+
+! Community specific fixes
+
+! Wikitubia (YouTube Wiki)
+youtube.fandom.com##.DiscordWidget
+youtube.fandom.com##.mpwt-island.mpwt-socials
+
+! World of Warcraft (WOWPedia)
+wowpedia.fandom.com##.bg-darkblue.mpcontentbox > .center > div
+wowpedia.fandom.com##.bg-darkblue.mpcontentbox
+
+! Naruto
+naruto.fandom.com##table.mainpage-box:nth-of-type(6)
+naruto.fandom.com##.animangafooter
+
+! Fallout wiki
+fallout.fandom.com##.rcs-container > table.va-portal-section:nth-of-type(2) > tbody > tr:nth-of-type(2) > .va-portal-body
+
+
 ! Blocks "Migrate to Fandom" notices on Gamepedia wikis
+! Gamepedia has shutdown and merged with Fandom.com. These migrate to Fandom notices shouldn't appear on former Gamepedia wikis, but they do still appear on Gamepedia documentation and on some legacy pages. Leaving in as they aren't fully removed.
 help.fandom.com###fandom_notice
 help.gamepedia.com###fandom_notice
 gamepedia.com###fandom_notice
 fandom.com###fandom_notice
-! Fix background
-fandom.com##.fandom-community-header__background:style(width: 100% !important;)
+
